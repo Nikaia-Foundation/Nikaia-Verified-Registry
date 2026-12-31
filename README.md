@@ -1,7 +1,7 @@
 # The index of Nikaia's packages
 
-**Under construction.** The registry takes no packages yet: its reviewers are
-not named, and packages.nikaia-lang.org lists no package.
+**Under construction.** The registry holds no package yet, and
+packages.nikaia-lang.org lists none.
 
 One file for each package, `ba/base85n.toml` for `base85n`: who owns it, and
 for each version where its sources are, at which commit, with which hash, and
