@@ -1,7 +1,7 @@
 # The index of Nikaia's packages
 
-**Under construction.** The registry takes no packages yet: its signing key and its
-reviewers are not set up, and packages.nikaia-lang.org shows no pages.
+**Under construction.** The registry takes no packages yet: its reviewers are
+not named, and packages.nikaia-lang.org lists no package.
 
 One file for each package, `ba/base85n.toml` for `base85n`: who owns it, and
 for each version where its sources are, at which commit, with which hash, and
@@ -74,7 +74,9 @@ newest commit was checked.
 
 The workflow signs every merge with the registry's own SSH key. Its public key:
 
-<!-- FILL IN: the registry's public key, as one line of an `allowed_signers` file -->
+```
+registry@packages.nikaia-lang.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGZHz6Ttoki6ugx2QoxjWjJV1emMFkRXP1IqA1F7mMcl
+```
 
 With that line in a file `signers`, this checks the newest merge:
 
